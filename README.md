@@ -97,14 +97,12 @@ Compartilhe o notebook com permissão adequada para que o professor consiga abri
 Projeto acadêmico individual — Engenharia de Software.
 
 ## Checklist antes da submissão
+README.md: apresentação do projeto, objetivo, fontes utilizadas, diretriz do NotebookLM, perguntas realizadas, resultados e limitações.
 
-- [ ] Link compartilhado do NotebookLM preenchido e testado.
-- [ ] Fontes e links conferidos.
-- [ ] Cada afirmação importante do README e das respostas possui fonte verificável.
-- [ ] Mapa mental PNG adicionado.
-- [ ] Slides PDF adicionados.
-- [ ] Guia de estudos adicionado.
-- [ ] Prints reais do NotebookLM com citações visíveis adicionados.
-- [ ] Nenhum dado pessoal ou conteúdo sem permissão foi publicado.
-- [ ] Repositório público, na conta do autor, com nome `segundo-cerebro-backend`.
-- [ ] Link enviado à plataforma é o do repositório GitHub.
+
+
+CHECKLIST-ANTES-DE-ENVIAR.md: mantém essa lista separada, apenas para seu controle.
+
+
+
+ENTREGA-DA-TAREFA.md: mantém as orientações sobre o que escrever e enviar na plataforma.
