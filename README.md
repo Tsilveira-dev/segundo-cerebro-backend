@@ -1,4 +1,4 @@
-# Segundo Cérebro — Backend e Empregabilidade
+# Segundo Cérebro — Backend 
 
 > **Tema e objetivo:** “Montar um segundo cérebro que compare frameworks de Node.js como Fastify, Express, Python para automações e Java, e me ajude a decidir o que estudar para conseguir vaga de desenvolvedor em empresas brasileiras e internacionais, como Itaú e Nubank, usando só fontes confiáveis.”
 
